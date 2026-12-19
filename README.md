@@ -8,23 +8,23 @@ A responsive liquor store website built with **HTML, CSS, JavaScript, and Bootst
 
 ### Homepage
 
-![Liquor store homepage banner](images/hero-bg.jpg)
+![Liquor store homepage banner](./images/hero-bg.jpg)
 
 ### Store and product showcase
 
-![Liquor store display](images/store-display.jpg)
+![Liquor store display](./images/store-display.jpg)
 
 ### About section
 
-![Drinks showcase](images/about-drinks.jpg)
+![Drinks showcase](./images/about-drinks.jpg)
 
 ### Product gallery
 
 | Product 1 | Product 2 | Product 3 |
 |---|---|---|
-| ![Product 1](images/product-1.jpg) | ![Product 2](images/product-2.jpg) | ![Product 3](images/product-3.jpg) |
+| ![Product 1](./images/product-1.jpg) | ![Product 2](./images/product-2.jpg) | ![Product 3](./images/product-3.jpg) |
 | **Product 4** | **Product 5** | **Product 6** |
-| ![Product 4](images/product-4.jpg) | ![Product 5](images/product-5.jpg) | ![Product 6](images/product-6.jpg) |
+| ![Product 4](./images/product-4.jpg) | ![Product 5](./images/product-5.jpg) | ![Product 6](./images/product-6.jpg) |
 
 ## Features
 
